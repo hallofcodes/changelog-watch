@@ -1,0 +1,12 @@
+{
+  "name": "changelog-watch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight zero-dependency watcher for public API docs, SDK releases, and status changelogs.",
+  "scripts": {
+    "check": "node src/check.mjs",
+    "check:dry": "node src/check.mjs --dry-run"
+  },
+  "license": "MIT"
+}

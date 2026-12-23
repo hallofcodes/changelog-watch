@@ -1,0 +1,23 @@
+[
+  {
+    "id": "typescript-release",
+    "name": "TypeScript Latest Release",
+    "url": "https://api.github.com/repos/microsoft/TypeScript/releases/latest",
+    "mode": "json-fields",
+    "fields": ["tag_name", "name", "published_at"]
+  },
+  {
+    "id": "github-status",
+    "name": "GitHub Status Summary",
+    "url": "https://www.githubstatus.com/api/v2/summary.json",
+    "mode": "json-fields",
+    "fields": ["status.indicator", "status.description"]
+  },
+  {
+    "id": "nodejs-latest",
+    "name": "Node.js Latest Dist",
+    "url": "https://nodejs.org/dist/index.json",
+    "mode": "json-first",
+    "fields": ["version", "date", "lts"]
+  }
+]

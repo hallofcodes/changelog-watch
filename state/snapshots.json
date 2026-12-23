@@ -1,0 +1,23 @@
+{
+  "typescript-release": {
+    "name": "TypeScript Latest Release",
+    "url": "https://api.github.com/repos/microsoft/TypeScript/releases/latest",
+    "hash": "472d66f58c6eb9f6",
+    "content": "{\n  \"tag_name\": \"v7.1.2\",\n  \"name\": \"TypeScript 7.1.2\",\n  \"published_at\": \"2026-12-17T21:13:38Z\"\n}",
+    "checkedAt": "2026-12-23T07:43:31.874Z"
+  },
+  "github-status": {
+    "name": "GitHub Status Summary",
+    "url": "https://www.githubstatus.com/api/v2/summary.json",
+    "hash": "7202d01bb0ca2813",
+    "content": "{\n  \"status.indicator\": \"none\",\n  \"status.description\": \"All Systems Operational\"\n}",
+    "checkedAt": "2026-12-23T07:43:32.268Z"
+  },
+  "nodejs-latest": {
+    "name": "Node.js Latest Dist",
+    "url": "https://nodejs.org/dist/index.json",
+    "hash": "316eedc1e6d7fd26",
+    "content": "{\n  \"version\": \"v27.0.0-alpha.0.4.0\",\n  \"date\": \"2026-12-17\",\n  \"lts\": false\n}",
+    "checkedAt": "2026-12-23T07:43:32.431Z"
+  }
+}
